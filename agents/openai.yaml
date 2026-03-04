@@ -1,0 +1,4 @@
+interface:
+  display_name: "OCR Layout Reader"
+  short_description: "Read PDF/images via OCR and localize extracted figures"
+  default_prompt: "Use $glm-ocr-skill to read this PDF/image, extract markdown text, and save referenced images locally."
