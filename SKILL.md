@@ -1,6 +1,16 @@
 ---
 name: glm-ocr-skill
 description: OCR and layout-parsing skill for reading local files or remote PDF/PNG/JPG/JPEG links and producing markdown plus local image assets. Use this skill whenever the agent needs to read PDF content, OCR images/screenshots, or perform document layout parsing.
+homepage: https://github.com/cs-qyzhang/glm-ocr-skill
+metadata:
+  {
+    "openclaw":
+      {
+        "emoji": "👓",
+        "requires": { "bins": ["python"], "env": ["GLM_API_KEY"] },
+        "primaryEnv": "GLM_API_KEY"
+      }
+  }
 ---
 
 # OCR File/Image Extractor
