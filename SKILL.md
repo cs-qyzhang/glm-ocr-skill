@@ -7,7 +7,7 @@ metadata:
     "openclaw":
       {
         "emoji": "👓",
-        "requires": { "bins": ["python"], "env": ["GLM_API_KEY"] },
+        "requires": { "bins": ["python3"], "env": ["GLM_API_KEY"] },
         "primaryEnv": "GLM_API_KEY"
       }
   }
